@@ -1,6 +1,6 @@
 # password-practice
 
-A minimal, offline password memorization tool. No server, no logging, no dependencies — just a single HTML file.
+A minimal, offline password memorization tool. No server, no logging, no dependencies - just a single HTML file.
  
 ## usage
  
