@@ -4,7 +4,7 @@ A minimal, offline password memorization tool. No server, no logging, no depende
  
 ## usage
  
-1. Download `password_practice.html`
+1. Download `desktop_practice.html` or `mobile_practice.html`
 2. Open it in any browser
 3. Paste your goal password, then practice typing it from memory
 ## features
